@@ -24,10 +24,6 @@ If you run into any technical issues, please create a [Support Ticket](https://d
 * Loot
 * Zombie Drops
 
-## Prices
-* Cars
-* Helis
-
 ## Events
 * Velociraptors
 * Boxing
