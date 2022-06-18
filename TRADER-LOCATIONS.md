@@ -10,7 +10,7 @@ Contains all general traders for the buying and selling of low-tier clothes, gun
 
 ## Junkyard
 Contains all vehicles for buying and selling. This does not include Helis, however.
-![](https://i.imgur.com/K5w6NwT.png)
+![](https://i.imgur.com/TjQYb8I.png)
 
 ## Fence's Goods
 Here, you sell all valuables that you find throughout the world. This includes bitcoins, intel, pokemon cards, phones, etc.
