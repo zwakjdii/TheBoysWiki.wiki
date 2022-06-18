@@ -41,7 +41,7 @@ Contains all helicopters for buying and selling. Listed below are the prices for
 | Diesel Headgear | $10k |
 | Diesel Ghillied Gear (Each Piece) | $10k |
 | Diesel Bag (300 Slot Backpack) | $150k |
-| NBC Gear (Each Piece) | $100k |
+| NBC Gear (Each Piece) | $1M |
 Contains all end-game gear. This gear nets you a much bigger inventory size and is highly sought after by players. Below are the prices for each article of clothing (note that each article has different skins for customization):
 ![](https://i.imgur.com/Jqb9Fff.png)
 
