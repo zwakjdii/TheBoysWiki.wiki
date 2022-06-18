@@ -15,7 +15,7 @@ If you run into any technical issues, please create a [Support Ticket](https://d
 # **TABLE OF CONTENTS**
 ## Server Rules
 * [Overall](https://github.com/zwakjdii/TheBoysWiki/wiki/Overall-Rules)
-* PvP
+* [PvP](https://github.com/zwakjdii/TheBoysWiki/wiki/PvP-Rules)
 * Base Building
 * Vehicles
 
