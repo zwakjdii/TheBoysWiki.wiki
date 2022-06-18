@@ -1,0 +1,12 @@
+### Trader Locations are marked by the red circle in the screenshots below
+
+## Mountain Pass
+Contains all general traders for the buying and selling of low-tier clothes, guns, meds, food, ammo, attachments, and base building materials/tools.
+![](https://i.imgur.com/TQVhSan.png)
+
+## Scav Hideout
+Contains all general traders for the buying and selling of low-tier clothes, guns, meds, food, ammo, attachments, and base building materials/tools.
+![](https://i.imgur.com/YnOUP8e.png)
+
+## Junkyard
+Contains all vehicles excluding
