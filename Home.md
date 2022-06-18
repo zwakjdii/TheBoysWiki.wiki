@@ -20,7 +20,7 @@ If you run into any technical issues, please create a [Support Ticket](https://d
 * [Vehicles](https://github.com/zwakjdii/TheBoysWiki/wiki/Vehicle-Rules)
 
 ## Making Money
-* Traders & Locations
+* [Traders, Locations, & Prices](https://github.com/zwakjdii/TheBoysWiki/wiki/Traders)
 * Loot
 * Zombie Drops
 
