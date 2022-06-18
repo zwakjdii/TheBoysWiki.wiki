@@ -13,7 +13,7 @@ Contains all land vehicles for buying and selling. This does not include Helis, 
 ![](https://i.imgur.com/TjQYb8I.png)
 
 ## Fence's Goods
-Here, you sell all valuables that you find throughout the world. This includes bitcoins, intel, pokemon cards, phones, etc. **This is a PvP Zone.**
+Here, you sell all valuables that you find throughout the world. This includes bitcoins, intel, pokemon cards, phones, etc. **THIS IS A PVP ZONE.**
 ![](https://i.imgur.com/xWtnl8C.png)
 
 ## Prapor's Heliport
@@ -26,5 +26,5 @@ Contains all end-game gear. This gear nets you a much bigger inventory size and 
 ![](https://i.imgur.com/Jqb9Fff.png)
 
 ## Mechanic's Precision Rifles
-Allows you to sell all high-tier guns. Note that you cannot buy these guns from the trader, you must find these guns while looting. **This is a PvP Zone**
+Allows you to sell all high-tier guns. Note that you cannot buy these guns from the trader, you must find these guns while looting. **THIS IS A PVP ZONE.**
 ![](https://i.imgur.com/S6avalZ.png)
