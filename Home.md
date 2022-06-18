@@ -8,7 +8,7 @@
 
 Welcome to _The Boys DayZ Wiki_! Here, you can find all the necessary information you need to get started. Please note that this wiki is a work in progress, if you cannot find any information on here that you need or if you feel something on here is unclear, please reach out to one of the server administrators.
 
-For more direct help, please join our [Discord](discord.gg/escapefromtarkov)
+For more direct help, please join our [Discord](https://discord.gg/escapefromtarkov)
 
 If you run into any technical issues, please create a [Support Ticket](https://discord.com/channels/704063266778906725/940291474531168346)
 
