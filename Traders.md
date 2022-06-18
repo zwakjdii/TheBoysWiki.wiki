@@ -18,10 +18,30 @@ Here, you sell all valuables that you find throughout the world. This includes b
 
 ## Prapor's Heliport
 Contains all helicopters for buying and selling. Listed below are the prices for all helicopter tiers:
-
+| Helicopter  | Price |
+| ------------- | ------------- |
+| R22  | $3M  |
+| LittleBird  | $5M  |
+| Ka26 | $6M |
+| BO105m | $7M |
+| Bell429 | $8M |
+| Mi2 | $8.5M |
+| Apache | $9M |
+| Blackhawk | $15M |
+| Blackhawk Cargo | $18M |
 ![](https://i.imgur.com/VOJKiYD.png)
 
 ## Ragman's Gear
+| Helicopter  | Price |
+| ------------- | ------------- |
+| Diesel Jacket  | $100k  |
+| Diesel Pants  | $100k  |
+| Diesel Gloves | $7.5k-$10k |
+| Diesel Shoes | $10k |
+| Diesel Headgear | $10k |
+| Diesel Ghillied Gear (Each Piece) | $10k |
+| Diesel Bag (300 Slot Backpack) | $150k |
+| NBC Gear (Each Piece) | $100k |
 Contains all end-game gear. This gear nets you a much bigger inventory size and is highly sought after by players. Below are the prices for each article of clothing (note that each article has different skins for customization):
 ![](https://i.imgur.com/Jqb9Fff.png)
 
