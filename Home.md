@@ -13,11 +13,11 @@ For more direct help, please join our [Discord](https://discord.gg/escapefromtar
 If you run into any technical issues, please create a [Support Ticket](https://discord.com/channels/704063266778906725/940291474531168346)
 
 # **TABLE OF CONTENTS**
-## Server Rules
-* [Overall](https://github.com/zwakjdii/TheBoysWiki/wiki/Overall-Rules)
-* [PvP](https://github.com/zwakjdii/TheBoysWiki/wiki/PvP-Rules)
-* [Base Building](https://github.com/zwakjdii/TheBoysWiki/wiki/Base-Building-Rules)
-* [Vehicles](https://github.com/zwakjdii/TheBoysWiki/wiki/Vehicle-Rules)
+## General Info
+* [Overall Rules](https://github.com/zwakjdii/TheBoysWiki/wiki/Overall-Rules)
+* [PvP Rules](https://github.com/zwakjdii/TheBoysWiki/wiki/PvP-Rules)
+* [Base Building Rules](https://github.com/zwakjdii/TheBoysWiki/wiki/Base-Building-Rules)
+* [Vehicles Rules](https://github.com/zwakjdii/TheBoysWiki/wiki/Vehicle-Rules)
 
 ## Making Money
 * [Traders, Locations, & Prices](https://github.com/zwakjdii/TheBoysWiki/wiki/Traders)
