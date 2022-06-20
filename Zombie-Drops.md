@@ -1,5 +1,5 @@
-![](https://i.imgur.com/8FQt5hi.png)
 ## NUGGETS HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
+![](https://i.imgur.com/8FQt5hi.png)
 | NUGGET  | CHANCE |
 | ------------- | ------------- |
 | Copper  | 60%  |
