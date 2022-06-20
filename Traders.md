@@ -10,7 +10,7 @@
 
 ## Junkyard
 ### Contains all land vehicles for buying and selling. This does not include Helis, however.
-![](https://i.imgur.com/TjQYb8I.png)
+![](https://i.imgur.com/DVVc1cZ.png)
 
 ## Fence's Goods
 ### Here, you sell all valuables that you find throughout the world. This includes bitcoins, intel, pokemon cards, phones, etc. **THIS IS A PVP ZONE.**
