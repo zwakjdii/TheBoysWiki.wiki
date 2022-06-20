@@ -1,3 +1,4 @@
+![](https://i.imgur.com/8FQt5hi.png)
 ## NUGGETS HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
 | NUGGET  | CHANCE |
 | ------------- | ------------- |
@@ -7,10 +8,6 @@
 | Silver  | 30%  |
 | Tin  | 20%  |
 | Uranium  | 10%  |
-
-***
-
-![](https://i.imgur.com/8FQt5hi.png)
 
 ## DILDOS HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
 | DILDO  | Chance |
