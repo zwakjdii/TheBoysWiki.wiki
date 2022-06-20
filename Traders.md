@@ -48,5 +48,5 @@
 ![](https://i.imgur.com/Jqb9Fff.png)
 
 ## Mechanic's Precision Rifles
-###Allows you to sell all high-tier guns. Note that you cannot buy these guns from the trader, you must find these guns while looting. **THIS IS A PVP ZONE.**
+### Allows you to sell all high-tier guns. Note that you cannot buy these guns from the trader, you must find these guns while looting. **THIS IS A PVP ZONE.**
 ![](https://i.imgur.com/S6avalZ.png)
