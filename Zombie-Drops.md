@@ -9,8 +9,8 @@
 | Tin  | 20%  |
 | Uranium  | 10%  |
 ***
-![](https://i.imgur.com/oAFWKFO.png)
 ## DILDOS HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
+![](https://i.imgur.com/oAFWKFO.png)
 | DILDO  | Chance |
 | ------------- | ------------- |
 | Brown  | 100%  |
@@ -24,8 +24,8 @@
 | Peppermint  | 20%  |
 | Gold  | 10%  |
 ***
-![](https://i.imgur.com/jwROIo0.png)
 ## GEMS HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
+![](https://i.imgur.com/jwROIo0.png)
 | GEM  | Chance |
 | ------------- | ------------- |
 | Ruby  | 80%  |
@@ -35,8 +35,8 @@
 | Turquoise  | 20%  |
 | Jade  | 5%  |
 ***
-![](https://i.imgur.com/T2nYvJZ.png)
 ## PHONES HAVE A 10% CHANCE OF DROPPING ON ZOMBIES, WITH THE FOLLOWING CHANCES FOR EACH:
+![](https://i.imgur.com/T2nYvJZ.png)
 | GEM  | Chance |
 | ------------- | ------------- |
 | Black  | 20%  |
