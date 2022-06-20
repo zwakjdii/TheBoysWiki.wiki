@@ -32,7 +32,7 @@ Contains all helicopters for buying and selling. Listed below are the prices for
 ![](https://i.imgur.com/VOJKiYD.png)
 
 ## Ragman's Gear
-| Helicopter  | Price |
+| Piece  | Price |
 | ------------- | ------------- |
 | Diesel Jacket  | $100k  |
 | Diesel Pants  | $100k  |
