@@ -21,8 +21,7 @@ If you run into any technical issues, please create a [Support Ticket](https://d
 
 ## Making Money
 * [Traders, Locations, & Prices](https://github.com/zwakjdii/TheBoysWiki/wiki/Traders)
-* Loot
-* Zombie Drops
+* [Zombie Drops](https://github.com/zwakjdii/TheBoysWiki/wiki/Loot)
 
 ## Events
 * Velociraptors
